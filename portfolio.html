@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Artifacts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.jump{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;margin:0;list-style:none}
+.jump a{flex:none;display:block;padding:8px 14px;border:1px solid #3a5b7c;border-radius:999px;color:#fff;text-decoration:none;font-size:14px;white-space:nowrap}
+.jump a:hover{background:#1b3d61}
+.art{border-top:1px solid var(--line)}
+.art:nth-of-type(even){background:var(--card)}
+.art .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:860px){.art .wrap{grid-template-columns:1fr}}
+.meta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:0 0 18px;font-size:15px}
+.meta dt{font-weight:700}.meta dd{margin:0;color:var(--soft)}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-bottom:14px}
+.status::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--yel);box-shadow:0 0 0 3px color-mix(in srgb,var(--yel) 35%,transparent)}
+.changes{padding-left:1.2em;margin:0}.changes li{margin-bottom:6px}
+.viewer{position:sticky;top:84px}
+.pages{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.pages figure{flex:0 0 100%;scroll-snap-align:start;margin:0}
+.pages img{border:1px solid var(--line);border-radius:6px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08);width:100%}
+.pages figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.pager{display:flex;align-items:center;gap:10px;margin-top:8px}
+.pager button{min-width:44px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.pager button:hover{border-color:var(--teal)}
+.pager span{font-size:14px;color:var(--soft)}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ba figcaption{font-weight:700;font-size:13px;color:var(--soft);margin-top:4px}
+.more{font-size:15px;color:var(--soft)}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a><nav class="nav" aria-label="Main"><div class="wrap"><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="5" y="5" width="20" height="20" rx="4" fill="#0c8a8f"/><g stroke="#f5b70a" stroke-width="2"><path d="M10 1v4M15 1v4M20 1v4M10 25v4M15 25v4M20 25v4M1 10h4M1 15h4M1 20h4M25 10h4M25 15h4M25 20h4"/></g><circle cx="15" cy="15" r="4" fill="#f5b70a"/></svg>Isaiah Archuleta</a><ul><li><a href="index.html">Home</a></li><li><a href="portfolio.html" aria-current=page>Portfolio</a></li><li><a href="rationale.html">Design Rationale</a></li><li><a href="review.html">Performance Review</a></li></ul></div></nav>
+<main id="main">
+<section class="hero"><div class="wrap" style="padding-block:clamp(28px,4vw,48px)">
+<h1>Portfolio</h1><p>These six pieces show the different kinds of writing I did this semester, from job applications to a training manual. For the ones I revised, I listed exactly what I changed based on Professor Newlon’s feedback.</p>
+<ul class="jump"><li><a href="#resume">Resume</a></li><li><a href="#cover-letter">Cover Letter</a></li><li><a href="#memo">Memo</a></li><li><a href="#manual">Barista Training Manual</a></li><li><a href="#infographic">Infographic</a></li><li><a href="#logo">Circuit Forward Logo</a></li><li><a href="review.html">Performance Proposal</a></li></ul></div></section>
+<section class="band art" id="resume"><div class="wrap">
+<div><h2>Resume</h2><div class="status">Revised after feedback</div>
+<dl class="meta"><dt>Genre</dt><dd>Employment document</dd><dt>Audience</dt><dd>Hiring managers for healthcare and customer-facing roles</dd><dt>Purpose</dt><dd>Show my pharmacy and barista experience and my engineering studies on one easy-to-read page.</dd></dl>
+<h3>What I changed</h3><ul class="changes"><li>Rewrote my summary as one sentence, following the example from class.</li><li>Changed “current” to “Present” and made all the dates use the same format.</li><li>Started every bullet with an action verb and indented the bullets.</li><li>Listed my degree as Associate of Engineering Science with my dates (Summer 2026 – Present) and took out the pathway wording.</li></ul></div>
+<div class="viewer"><div class="pages" tabindex="0" aria-label="Resume pages"><figure><img src="img/resume-1.jpg" alt="Resume, page 1 of 1" loading="lazy"><figcaption>Page 1 of 1</figcaption></figure></div></div></div></section><section class="band art" id="cover-letter"><div class="wrap">
+<div><h2>Cover Letter</h2><div class="status">Revised after feedback</div>
+<dl class="meta"><dt>Genre</dt><dd>Employment correspondence</dd><dt>Audience</dt><dd>The hiring manager for a Pharmacy Technician I opening at Denver Health</dd><dt>Purpose</dt><dd>Show how my pharmacy and customer service experience fit the job posting.</dd></dl>
+<h3>What I changed</h3><ul class="changes"><li>Took my name and contact info off the top of the letter.</li><li>Removed the extra “Hiring Manager” line above the company name and kept the company’s full address.</li><li>Changed the Attention line to Hiring Manager and un-bolded the Attention and Subject lines.</li><li>Said exactly where I found the job (the Careers page on the Denver Health website).</li><li>Made my signature 12-point and kept the Enclosure line.</li></ul></div>
+<div class="viewer"><div class="pages" tabindex="0" aria-label="Cover Letter pages"><figure><img src="img/cover-1.jpg" alt="Cover Letter, page 1 of 1" loading="lazy"><figcaption>Page 1 of 1</figcaption></figure></div></div></div></section><section class="band art" id="memo"><div class="wrap">
+<div><h2>Memo: New Mobile Order Procedures</h2><div class="status">Publishable, no changes needed</div>
+<dl class="meta"><dt>Genre</dt><dd>Workplace correspondence</dd><dt>Audience</dt><dd>All café staff at Brewed Awakening Café</dd><dt>Purpose</dt><dd>Tell staff about the new mobile ordering system and what they need to do before it starts.</dd></dl>
+<h3>Notes</h3><ul class="changes"><li>No changes were needed. I used headings, bold labels, and clear dates so staff could find what to do quickly.</li></ul></div>
+<div class="viewer"><div class="pages" tabindex="0" aria-label="Memo: New Mobile Order Procedures pages"><figure><img src="img/memo-1.jpg" alt="Memo: New Mobile Order Procedures, page 1 of 2" loading="lazy"><figcaption>Page 1 of 2</figcaption></figure><figure><img src="img/memo-2.jpg" alt="Memo: New Mobile Order Procedures, page 2 of 2" loading="lazy"><figcaption>Page 2 of 2</figcaption></figure></div><div class="pager"><button type="button" data-dir="-1" aria-label="Previous page">←</button><button type="button" data-dir="1" aria-label="Next page">→</button><span>2 pages, scroll sideways or use the arrows</span></div></div></div></section><section class="band art" id="manual"><div class="wrap">
+<div><h2>Barista Training Manual</h2><div class="status">Revised after feedback</div>
+<dl class="meta"><dt>Genre</dt><dd>Instructional manual</dd><dt>Audience</dt><dd>New coffee shop employees with no barista experience</dd><dt>Purpose</dt><dd>Teach new baristas the basics: opening, taking orders, making drinks, food safety, cleaning, and closing.</dd></dl>
+<h3>What I changed</h3><ul class="changes"><li>Added a cover image and four labeled diagrams: making espresso, steaming milk, building a latte, and cleaning.</li><li>Fixed the table of contents so the page numbers are right.</li><li>Added punctuation in the Common Problems list so each problem is separated from what to do about it.</li><li>Rewrote the instructions in third person.</li><li>Fixed my Works Cited and added in-text citations for the CDC and FDA.</li></ul></div>
+<div class="viewer"><div class="pages" tabindex="0" aria-label="Barista Training Manual pages"><figure><img src="img/manual-1.jpg" alt="Barista Training Manual, page 1 of 7" loading="lazy"><figcaption>Page 1 of 7</figcaption></figure><figure><img src="img/manual-2.jpg" alt="Barista Training Manual, page 2 of 7" loading="lazy"><figcaption>Page 2 of 7</figcaption></figure><figure><img src="img/manual-3.jpg" alt="Barista Training Manual, page 3 of 7" loading="lazy"><figcaption>Page 3 of 7</figcaption></figure><figure><img src="img/manual-4.jpg" alt="Barista Training Manual, page 4 of 7" loading="lazy"><figcaption>Page 4 of 7</figcaption></figure><figure><img src="img/manual-5.jpg" alt="Barista Training Manual, page 5 of 7" loading="lazy"><figcaption>Page 5 of 7</figcaption></figure><figure><img src="img/manual-6.jpg" alt="Barista Training Manual, page 6 of 7" loading="lazy"><figcaption>Page 6 of 7</figcaption></figure><figure><img src="img/manual-7.jpg" alt="Barista Training Manual, page 7 of 7" loading="lazy"><figcaption>Page 7 of 7</figcaption></figure></div><div class="pager"><button type="button" data-dir="-1" aria-label="Previous page">←</button><button type="button" data-dir="1" aria-label="Next page">→</button><span>7 pages, scroll sideways or use the arrows</span></div></div></div></section><section class="band art" id="infographic"><div class="wrap">
+<div><h2>Infographic: Where Does U.S. Electricity Come From?</h2><div class="status">Revised after feedback</div>
+<dl class="meta"><dt>Genre</dt><dd>Data visualization</dd><dt>Audience</dt><dd>General readers curious about the U.S. power grid</dd><dt>Purpose</dt><dd>Show where U.S. electricity came from in 2025 in a way that’s quick to read.</dd></dl>
+<h3>What I changed</h3><ul class="changes"><li>Changed “Sources” to “Works Cited” and put both sources in MLA format.</li><li>Added in-text citations under each chart and the fast fact.</li><li>Double-checked every percentage against the EIA website.</li></ul></div>
+<div class="viewer"><div class="ba"><figure style="margin:0"><img src="img/infographic_before.jpg" alt="Original infographic before revision, with a Sources section instead of Works Cited and no in-text citations" loading="lazy"><figcaption>Before</figcaption></figure><figure style="margin:0"><img src="img/infographic.jpg" alt="Revised infographic: donut chart of fossil fuels 58%, nuclear 18%, renewables 24%; bar chart of top sources; fast fact that utility-scale solar grew 34%; MLA citations and Works Cited" loading="lazy"><figcaption>After</figcaption></figure></div></div></div></section><section class="band art" id="logo"><div class="wrap">
+<div><h2>Circuit Forward Logo</h2><div class="status">Complete</div>
+<dl class="meta"><dt>Genre</dt><dd>Visual brand design</dd><dt>Audience</dt><dd>Transfer programs, future employers, and classmates</dd><dt>Purpose</dt><dd>Design a personal logo that shows my goal of becoming an electrical engineer.</dd></dl>
+<h3>Notes</h3><ul class="changes"><li>My logo combines a graduation cap, a gear, circuit lines that turn into an arrow, and an open book. The tagline Learn, Build, Explore, Engineer sums up my path from community college to engineering. I used its navy, teal, and yellow for this website too.</li></ul></div>
+<div class="viewer"><div class="pages" tabindex="0" aria-label="Circuit Forward Logo pages"><figure><img src="img/logo.png" alt="Circuit Forward Logo, page 1 of 1" loading="lazy"><figcaption>Page 1 of 1</figcaption></figure></div></div></div></section>
+<section class="band"><div class="wrap"><h2>More from the course</h2>
+<p class="more">My Flyer, Case Study, and Digital Identity and Brand Narrative were also marked Publishable with no changes needed. I also finished the Blogging, Surveys, Logos, and Mission Statement activities.</p></div></section>
+<script>{
+for(const b of document.querySelectorAll('.pager button')){b.addEventListener('click',()=>{const s=b.closest('.viewer').querySelector('.pages');s.scrollBy({left:Number(b.dataset.dir)*s.clientWidth,behavior:'smooth'})})}
+for(const s of document.querySelectorAll('.pages')){s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();s.scrollBy({left:(e.key==='ArrowRight'?1:-1)*s.clientWidth,behavior:'smooth'})}})}
+}</script>
+</main>
+<footer class="foot"><div class="wrap"><span>Isaiah Archuleta, ENG 1031-X41 Technical Writing I, Arapahoe Community College, Fall 2026</span><span>Contact: Isaiaharchuleta98@gmail.com</span></div></footer>
+</body></html>

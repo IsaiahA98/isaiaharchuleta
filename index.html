@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isaiah Archuleta Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.tile{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .15s}
+.tile:hover{transform:translateY(-3px);border-color:var(--teal)}
+.thumb{height:220px;overflow:hidden;background:#e9eef3;display:block;border-bottom:4px solid var(--teal)}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.tt{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px}
+.tt b{font-size:17px;line-height:1.3}.tt small{color:var(--soft);font-size:14px}
+.tt em{font-style:normal;font-size:13px;font-weight:600;color:var(--teal);margin-top:6px}
+.tile.logo .thumb{background:#fff}.tile.logo .thumb img{object-fit:contain;padding:16px}
+.tile.prop .thumb{display:flex;align-items:center;justify-content:center;background:var(--navy)}
+.tile.prop .thumb img{object-fit:contain;padding:20px;background:#fff;height:auto;width:80%;border-radius:8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin:26px 0 0;padding:0;list-style:none}
+.facts li{border-left:4px solid var(--yel);padding:4px 0 4px 14px;color:#d3e0ec;font-size:15px}
+.facts b{display:block;font:800 30px Montserrat,sans-serif;color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.path{border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.path h3 a{text-decoration:none}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a><nav class="nav" aria-label="Main"><div class="wrap"><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="5" y="5" width="20" height="20" rx="4" fill="#0c8a8f"/><g stroke="#f5b70a" stroke-width="2"><path d="M10 1v4M15 1v4M20 1v4M10 25v4M15 25v4M20 25v4M1 10h4M1 15h4M1 20h4M25 10h4M25 15h4M25 20h4"/></g><circle cx="15" cy="15" r="4" fill="#f5b70a"/></svg>Isaiah Archuleta</a><ul><li><a href="index.html" aria-current=page>Home</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="rationale.html">Design Rationale</a></li><li><a href="review.html">Performance Review</a></li></ul></div></nav>
+<main id="main">
+<section class="hero"><svg class="trace" viewBox="0 0 1200 400" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<g fill="none" stroke="#164a73" stroke-width="3"><path d="M640 40H860l40 40H1200"/><path d="M700 360H900l50-50h250"/><path d="M780 200h120l40-40h260"/><path d="M820 120h80"/><path d="M760 280h90l30 30"/></g>
+<g fill="none" stroke="#0c8a8f" stroke-width="5"><path d="M560 300h180l60-60h120l40 40h240"/></g>
+<g fill="#f5b70a"><circle cx="560" cy="300" r="9"/><circle cx="920" cy="240" r="7"/><circle cx="1050" cy="280" r="7"/></g>
+<g fill="#164a73"><circle cx="640" cy="40" r="6"/><circle cx="700" cy="360" r="6"/><circle cx="780" cy="200" r="6"/><circle cx="820" cy="120" r="6"/><circle cx="760" cy="280" r="6"/></g></svg><div class="wrap">
+<h1>Isaiah Archuleta<br>Technical Writing Portfolio</h1>
+<p class="lede">Hi, I’m Isaiah. This site collects my best work from Technical Writing I at Arapahoe Community College this fall. I’m a full-time student and a barista, and I’m working toward an Associate of Engineering Science so I can transfer into an electrical engineering program.</p>
+<ul class="facts"><li><b>8</b>major projects turned in</li><li><b>4</b>marked Publishable the first time</li><li><b>4</b>revised using feedback</li><li><b>9 of 9</b>weekly prep assignments done</li></ul>
+<div class="btns"><a class="btn" href="portfolio.html">View the portfolio</a><a class="btn ghost" href="review.html">Read the performance review</a></div>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>My work</h2>
+<p>Each piece is a different kind of writing. Click a card to see the full document, who I wrote it for, and what I changed.</p>
+<div class="tiles"><a class="tile" href="portfolio.html#resume"><span class="thumb"><img src="img/resume-1.jpg" alt="" loading="lazy"></span><span class="tt"><b>Resume</b><small>Employment document</small><em>Revised after feedback</em></span></a><a class="tile" href="portfolio.html#cover-letter"><span class="thumb"><img src="img/cover-1.jpg" alt="" loading="lazy"></span><span class="tt"><b>Cover Letter</b><small>Employment correspondence</small><em>Revised after feedback</em></span></a><a class="tile" href="portfolio.html#memo"><span class="thumb"><img src="img/memo-1.jpg" alt="" loading="lazy"></span><span class="tt"><b>Memo: New Mobile Order Procedures</b><small>Workplace correspondence</small><em>Publishable, no changes needed</em></span></a><a class="tile" href="portfolio.html#manual"><span class="thumb"><img src="img/manual-1.jpg" alt="" loading="lazy"></span><span class="tt"><b>Barista Training Manual</b><small>Instructional manual</small><em>Revised after feedback</em></span></a><a class="tile" href="portfolio.html#infographic"><span class="thumb"><img src="img/infographic.jpg" alt="" loading="lazy"></span><span class="tt"><b>Infographic: Where Does U.S. Electricity Come From?</b><small>Data visualization</small><em>Revised after feedback</em></span></a><a class="tile logo" href="portfolio.html#logo"><span class="thumb"><img src="img/logo.png" alt="" loading="lazy"></span><span class="tt"><b>Circuit Forward Logo</b><small>Visual brand design</small><em>Complete</em></span></a>
+<a class="tile prop" href="review.html"><span class="thumb"><img src="img/labor_chart.png" alt="" loading="lazy"></span><span class="tt"><b>Performance Proposal</b><small>Formal proposal</small><em>Final grade recommendation</em></span></a>
+</div></div></section>
+<section class="band alt"><div class="wrap two">
+<div class="path"><h3><a href="rationale.html">Design Rationale</a></h3><p>Why I set up the site this way and who it’s for.</p></div>
+<div class="path"><h3><a href="review.html">Performance Review</a></h3><p>My proposal for my final grade, backed up with examples from this portfolio.</p></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Isaiah Archuleta, ENG 1031-X41 Technical Writing I, Arapahoe Community College, Fall 2026</span><span>Contact: Isaiaharchuleta98@gmail.com</span></div></footer>
+</body></html>

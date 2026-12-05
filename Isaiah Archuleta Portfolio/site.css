@@ -1,0 +1,46 @@
+/* VOICE everyday-professional: a student engineer's technical writing portfolio
+   IDEA a circuit board: pages are components joined by one teal trace, yellow nodes mark finished work
+   PICTURE the portfolio wall itself: real page previews of every artifact on the home page
+   COLOUR Circuit Forward brand: navy #0d2a47 field, teal #0c8a8f trace, yellow #f5b70a node, white ground
+   TYPE Montserrat 800 display (echoes the logo lettering) + Inter text
+   LAYOUT navy band with name and trace, then a full-width grid of artifact cards; stacks to one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1622);--ink:light-dark(#13212f,#e8eef4);--soft:light-dark(#4a5a6b,#a9b7c5);--navy:#0d2a47;--teal:light-dark(#0c7b80,#3cc0c4);--yel:#f5b70a;--line:light-dark(#dbe3ea,#22364a);--card:light-dark(#f4f7f9,#112233)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.2vw,34px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em;max-width:70ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--yel);color:#000;padding:8px 12px;z-index:9}
+/* nav */
+.nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5;border-bottom:3px solid var(--yel)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 18px Montserrat,sans-serif;margin-right:auto}
+.brand svg{flex:none}
+.nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0}
+.nav li a{display:block;color:#dce8f3;text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:600;font-size:15px}
+.nav li a:hover{background:#1b3d61;color:#fff}
+.nav li a[aria-current=page]{background:var(--yel);color:#13212f}
+/* hero band */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding-block:clamp(36px,6vw,72px);position:relative;z-index:1}
+.hero p{color:#d3e0ec;font-size:18px;text-wrap:balance}
+.hero .trace{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.4}
+@media(max-width:700px){.hero .trace{display:none}}
+.lede{font-size:19px}
+.band{padding-block:clamp(32px,4.5vw,64px)}
+.alt{background:var(--card)}
+.foot{background:var(--navy);color:#c8d6e4;padding-block:28px;font-size:15px}
+.foot a{color:#fff}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.btn{display:inline-block;background:var(--yel);color:#13212f;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px;min-height:44px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #5d7fa1}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
